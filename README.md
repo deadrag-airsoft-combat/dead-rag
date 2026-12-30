@@ -2,12 +2,14 @@
 
 Juego de airsoft para PC con Windows. Puedes jugar solo o en línea con tus amigos.
 
-## Descargar
+Aquí están los parches del juego. El juego los busca solo: cuando hay uno nuevo, te avisa al abrirlo, te dice qué trae y lo pone con un botón. No tienes que descargar nada de esta página.
 
-1. Entra en [la última versión](https://github.com/deadrag-airsoft-combat/dead-rag/releases/latest).
-2. Descarga **Instalar.Dead.Rag.exe** y ábrelo.
-3. La guía en PDF está en el mismo sitio.
+## Si aún no tienes el juego
 
-El juego avisa cuando hay un parche nuevo y lo pone con un botón. No necesitas clave ni cuenta.
+Pide el instalador a la persona que te ha pasado este enlace. No necesitas clave ni cuenta.
+
+## Para jugar en línea
+
+Todos tenéis que llevar la misma versión. La última es la **1.5.57**.
 
 Es un juego hecho por afición. Los créditos y las licencias del material están dentro del juego.
