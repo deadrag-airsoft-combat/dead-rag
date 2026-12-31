@@ -1,14 +1,24 @@
 {
- "v": "1.5.58",
- "archivo": "parches/1.5.58.zona",
+ "v": "1.5.59",
+ "archivo": "parches/1.5.59.zona",
  "prog": "1.5.56",
  "pagina": "https://github.com/deadrag-airsoft-combat/dead-rag",
  "nov": {
   "es": [
-   "Portada nueva: un jugador entre el polvo de Viento de Poniente al atardecer, al abrir el juego y detrás del menú."
+   "Nadie dispara a través de un compañero: las bolas rebotan en él, sobre todo si está en desangre. Con «Fuego amigo» puesto, el que está de pie sí cae.",
+   "Banco de trabajo arreglado: cambian bien las miras, las piezas y el color, en todas las réplicas.",
+   "Conexión de HPA nueva y nadie se queda colgado en el aire al ser tocado.",
+   "Las voces de los compañeros salen encendidas, más bajas y con su propio volumen.",
+   "Sin modo historia. Conservas tu partida.",
+   "Próximamente: Especial San Antón, del 12 al 18 de enero."
   ],
   "en": [
-   "New cover: a player in the dust of Viento de Poniente at sunset, when you open the game and behind the menu."
+   "No one shoots through a teammate: BBs bounce off them, above all if they are bleeding out. With “Friendly fire” on, a standing teammate is still eliminated.",
+   "Workbench fixed: sights, parts and colour change properly on every replica.",
+   "New HPA connection, and no one hangs in mid-air when hit.",
+   "Teammate voices are on, quieter and with their own volume.",
+   "No story mode. You keep your progress.",
+   "Coming soon: San Antón Special, 12 to 18 January."
   ]
  }
 }

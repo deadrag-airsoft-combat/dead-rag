@@ -10,6 +10,6 @@ Pide el instalador a la persona que te ha pasado este enlace. No necesitas clave
 
 ## Para jugar en línea
 
-Todos tenéis que llevar la misma versión. La última es la **1.5.58**.
+Todos tenéis que llevar la misma versión. La última es la **1.5.59**.
 
 Es un juego hecho por afición. Los créditos y las licencias del material están dentro del juego.
