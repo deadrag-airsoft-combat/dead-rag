@@ -1,18 +1,14 @@
 {
- "v": "1.5.57",
- "archivo": "parches/1.5.57.zona",
+ "v": "1.5.58",
+ "archivo": "parches/1.5.58.zona",
  "prog": "1.5.56",
  "pagina": "https://github.com/deadrag-airsoft-combat/dead-rag",
  "nov": {
   "es": [
-   "Viento de Poniente: el pueblo estrena nombre. Las calles, plazas, parques, comercios y carteles llevan ahora nombres inventados, también en el mapa y en el modo historia. Los equipos se llaman ahora Compañía Galerna y Compañía Calima.",
-   "Cartel de la rotonda: las letras luminosas de la entrada dicen «Viento de Poniente», cada una con su color de noche.",
-   "Uniformes sin parche de serie: ya no llevan todos el de Compañía Bravo. Puedes ponértelo, en verde o en rojo, en Personalizar, Parches. El marcador lleva ahora el escudo de Dead Rag."
+   "Portada nueva: un jugador entre el polvo de Viento de Poniente al atardecer, al abrir el juego y detrás del menú."
   ],
   "en": [
-   "Viento de Poniente: the town has a new name. Streets, squares, parks, shops and signs now have made-up names, on the map and in story mode too. The teams are now called Galerna Company and Calima Company.",
-   "Roundabout sign: the light-up letters at the town entrance now read “Viento de Poniente”, each with its own colour at night.",
-   "No default patch on uniforms: players no longer all wear the Bravo Company patch. You can still put it on, in green or red, under Customise, Patches. The scoreboard now shows the Dead Rag badge."
+   "New cover: a player in the dust of Viento de Poniente at sunset, when you open the game and behind the menu."
   ]
  }
 }
