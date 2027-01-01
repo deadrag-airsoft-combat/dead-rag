@@ -1,20 +1,26 @@
 {
- "v": "1.5.60",
- "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.60/1.5.60.zona",
+ "v": "1.5.61",
+ "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.61/1.5.61.zona",
  "prog": "1.5.56",
  "pagina": "https://github.com/deadrag-airsoft-combat/dead-rag",
  "nov": {
   "es": [
-   "Reportes de fallos: en el menú y en la pausa hay un botón nuevo, «Reportes». Escribe qué ha pasado y llega a quien hace el juego.",
-   "Antes de enviar ves todo lo que se manda. Tu nick no va.",
-   "Conservas tu partida y tus desbloqueos.",
-   "Próximamente: Especial San Antón, del 12 al 18 de enero."
+   "El juego ya no se congela cuando llueve en Todos contra todos.",
+   "Lluvia: las eléctricas se anulan y pasas a la secundaria de gas o HPA. Si no llevas, quedas eliminado. Al reaparecer, la eléctrica sale en HPA.",
+   "Movimiento más natural, y las hojas de las puertas ya no se atraviesan.",
+   "Arreglados el sonido al eliminarte, la puerta de la sala C4 y la foto de grupo.",
+   "Especial de San Antón, del 12 al 18 de enero.",
+   "El juego cuenta cuánta gente está jugando, de forma anónima. Se quita en Ajustes, Manejo, Privacidad.",
+   "Conservas tu partida y tus desbloqueos."
   ],
   "en": [
-   "Bug reports: there is a new “Report” button in the menu and in the pause screen. Write what happened and it reaches the person who makes the game.",
-   "You see everything that is sent before you send it. Your nickname is not included.",
-   "You keep your progress and unlocks.",
-   "Coming soon: San Antón Special, 12 to 18 January."
+   "The game no longer freezes when it rains in Free for all.",
+   "Rain: electric replicas stop working and you switch to your gas or HPA secondary. If you don't have one, you are out. When you respawn, the electric one comes back as HPA.",
+   "More natural movement, and you can no longer walk through open doors.",
+   "Fixed the sound when you are hit out, the door of room C4 and the group photo.",
+   "San Antón special, 12 to 18 January.",
+   "The game counts how many people are playing, anonymously. Turn it off in Settings, Controls, Privacy.",
+   "You keep your progress and unlocks."
   ]
  }
 }
