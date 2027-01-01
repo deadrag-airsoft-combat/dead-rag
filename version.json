@@ -1,18 +1,27 @@
 {
- "v": "1.5.62",
- "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.62/1.5.62.zona",
+ "v": "1.5.63",
+ "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.63/1.5.63.zona",
  "prog": "1.5.56",
  "pagina": "https://github.com/deadrag-airsoft-combat/dead-rag",
+ "grupo": "https://t.me/+4rm2nWS6lhwxNGU0",
  "nov": {
   "es": [
-   "Vídeo del especial de San Antón al abrir el menú. El evento, del 12 al 18 de enero.",
-   "Nueve puertas que daban a un muro o a la valla ya no se abren. Esas casas tienen otra entrada.",
-   "Conservas tu partida y tus desbloqueos."
+   "Botón «Únete al grupo» para hablar con otros jugadores y quedar para jugar.",
+   "San Antón más claro: una tarjeta explica qué hacer, la antorcha va por carretera desde la gasolinera y, al encender la hoguera, todos lo celebran. Del 12 al 18 de enero.",
+   "Cubierto, apuntas por encima de palés y cajas, y rodeas coches sin despegarte.",
+   "Los jugadores dicen dónde les han dado: casco, chaleco, mano, rodilla…",
+   "Ventanas abiertas, cajas de munición y troncos de palmera ya no se atraviesan.",
+   "Sonido nuevo de las bolas en el cuerpo.",
+   "Los logros cuestan un poco más. Lo que ya tenías abierto sigue abierto."
   ],
   "en": [
-   "Video of the San Antón special when the menu opens. The event runs from 12 to 18 January.",
-   "Nine doors that led to a wall or the fence no longer open. Those houses have another way in.",
-   "You keep your progress and unlocks."
+   "\"Join the group\" button to chat with other players and arrange games.",
+   "Clearer San Antón: a card explains what to do, the torch travels by road from the petrol station and everyone celebrates once the bonfire is lit. 12 to 18 January.",
+   "In cover, you aim over pallets and crates, and move around cars without letting go.",
+   "Players call where they were hit: helmet, vest, hand, knee…",
+   "No more walking through open windows, ammo crates and palm trunks.",
+   "New sound for BBs on the body.",
+   "Achievements take a bit more. Anything already unlocked stays unlocked."
   ]
  }
 }
