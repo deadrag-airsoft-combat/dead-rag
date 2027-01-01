@@ -1,25 +1,17 @@
 {
- "v": "1.5.61",
- "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.61/1.5.61.zona",
+ "v": "1.5.62",
+ "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.62/1.5.62.zona",
  "prog": "1.5.56",
  "pagina": "https://github.com/deadrag-airsoft-combat/dead-rag",
  "nov": {
   "es": [
-   "El juego ya no se congela cuando llueve en Todos contra todos.",
-   "Lluvia: las eléctricas se anulan y pasas a la secundaria de gas o HPA. Si no llevas, quedas eliminado. Al reaparecer, la eléctrica sale en HPA.",
-   "Movimiento más natural, y las hojas de las puertas ya no se atraviesan.",
-   "Arreglados el sonido al eliminarte, la puerta de la sala C4 y la foto de grupo.",
-   "Especial de San Antón, del 12 al 18 de enero.",
-   "El juego cuenta cuánta gente está jugando, de forma anónima. Se quita en Ajustes, Manejo, Privacidad.",
+   "Vídeo del especial de San Antón al abrir el menú. El evento, del 12 al 18 de enero.",
+   "Nueve puertas que daban a un muro o a la valla ya no se abren. Esas casas tienen otra entrada.",
    "Conservas tu partida y tus desbloqueos."
   ],
   "en": [
-   "The game no longer freezes when it rains in Free for all.",
-   "Rain: electric replicas stop working and you switch to your gas or HPA secondary. If you don't have one, you are out. When you respawn, the electric one comes back as HPA.",
-   "More natural movement, and you can no longer walk through open doors.",
-   "Fixed the sound when you are hit out, the door of room C4 and the group photo.",
-   "San Antón special, 12 to 18 January.",
-   "The game counts how many people are playing, anonymously. Turn it off in Settings, Controls, Privacy.",
+   "Video of the San Antón special when the menu opens. The event runs from 12 to 18 January.",
+   "Nine doors that led to a wall or the fence no longer open. Those houses have another way in.",
    "You keep your progress and unlocks."
   ]
  }
