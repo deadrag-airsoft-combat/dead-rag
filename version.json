@@ -1,27 +1,19 @@
 {
- "v": "1.5.63",
- "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.63/1.5.63.zona",
+ "v": "1.5.64",
+ "archivo": "https://github.com/deadrag-airsoft-combat/dead-rag/releases/download/v1.5.64/1.5.64.zona",
  "prog": "1.5.56",
  "pagina": "https://github.com/deadrag-airsoft-combat/dead-rag",
  "grupo": "https://t.me/+4rm2nWS6lhwxNGU0",
  "nov": {
   "es": [
-   "Botón «Únete al grupo» para hablar con otros jugadores y quedar para jugar.",
-   "San Antón más claro: una tarjeta explica qué hacer, la antorcha va por carretera desde la gasolinera y, al encender la hoguera, todos lo celebran. Del 12 al 18 de enero.",
-   "Cubierto, apuntas por encima de palés y cajas, y rodeas coches sin despegarte.",
-   "Los jugadores dicen dónde les han dado: casco, chaleco, mano, rodilla…",
-   "Ventanas abiertas, cajas de munición y troncos de palmera ya no se atraviesan.",
-   "Sonido nuevo de las bolas en el cuerpo.",
-   "Los logros cuestan un poco más. Lo que ya tenías abierto sigue abierto."
+   "Habla con todo tu equipo sin pulsar nada: en Online, Voz, marca el micrófono siempre abierto para tu equipo.",
+   "Si te curan varios compañeros a la vez, te recuperas antes: 5 segundos con uno, 3 con dos y 2 con tres.",
+   "Dispara mientras corres. Apuntas peor y corres algo más despacio."
   ],
   "en": [
-   "\"Join the group\" button to chat with other players and arrange games.",
-   "Clearer San Antón: a card explains what to do, the torch travels by road from the petrol station and everyone celebrates once the bonfire is lit. 12 to 18 January.",
-   "In cover, you aim over pallets and crates, and move around cars without letting go.",
-   "Players call where they were hit: helmet, vest, hand, knee…",
-   "No more walking through open windows, ammo crates and palm trunks.",
-   "New sound for BBs on the body.",
-   "Achievements take a bit more. Anything already unlocked stays unlocked."
+   "Talk to your whole team without pressing anything: in Online, Voice, tick the always-open microphone for your team.",
+   "If several teammates heal you at once you recover sooner: 5 seconds with one, 3 with two and 2 with three.",
+   "Shoot while running. Your aim is worse and you run a little slower."
   ]
  }
 }
